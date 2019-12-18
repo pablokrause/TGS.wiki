@@ -1,5 +1,5 @@
 Home
-Characters
+[Protagonists](https://github.com/pablokrause/TGS/wiki/Protagonists)
 Rules
 [Combat](https://github.com/pablokrause/TGS/wiki/Combat)
-Bestiary
+[Antagonists](https://github.com/pablokrause/TGS/wiki/Antagonists)
