@@ -1,1 +1,5 @@
 [Home]
+[Characters]
+[Rules]
+[Combat]
+[Bestiary]
