@@ -1,5 +1,5 @@
-[Home]
-[Characters]
-[Rules]
-[Combat]
-[Bestiary]
+Home
+Characters
+Rules
+[Combat](https://github.com/pablokrause/TGS/wiki/Combat)
+Bestiary
