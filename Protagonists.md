@@ -34,9 +34,11 @@ _Intentar que Coordination no sea el atributo overpowered._
 * **Willpower**: Ego
 
 # Skills
-  * **Proficient**: +3
-  * **Specialty**(extra die, pick the best)
-  * **Mastery**(Extra 1d6)
+*  **Proficient**: +3
+*  **Specialty**(extra die, pick the best)
+*  **Mastery**(Extra 1d6)
+
+List
 
 
 * **Spirituality**: Cults, Dimensions, Outsiders, Undeads, Prayers and Religions.
