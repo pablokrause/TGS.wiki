@@ -1,4 +1,4 @@
-**Introduction:**
+**Principles:**
 * This is not a reality simulator
 * Degree of success
 * Some random at creation
