@@ -2,7 +2,7 @@
 
 [Protagonists](https://github.com/pablokrause/TGS/wiki/Protagonists)
 
-[Combat](https://github.com/pablokrause/TGS/wiki/Combat)
+[Drama](https://github.com/pablokrause/TGS/wiki/Drama)
 
 [Exploration](https://github.com/pablokrause/TGS/wiki/Exploration)
 
