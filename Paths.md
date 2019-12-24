@@ -1,5 +1,5 @@
-* Dark Arts
-* Prayers
-* Elementalist
-* Fighting Styles
-* Races
+* [Dark Arts](https://docs.google.com/spreadsheets/d/1AgSIuZWk6-H8GHynNyTPUJMgVjXVq8amzgHTNWhZbXg/edit?usp=sharing)
+* [Prayers](https://docs.google.com/spreadsheets/d/1d3cQABo4pZNpa_09tEUvdnOnUUDImJwnWGmTUJiwl8c/edit?usp=sharing)
+* [Elementalist](https://docs.google.com/spreadsheets/d/1QD_0xJRGppsqXVx2CMdZuH4WKnTBQXTN1rvCLVzo4I8/edit?usp=sharing)
+* [Fighting Styles](https://docs.google.com/spreadsheets/d/1al2hRPeIdLqbeYOUwCbttZdwxbPIepBnkGNx-VUMP3A/edit?usp=sharing)
+* [Races](https://docs.google.com/spreadsheets/d/14UKmEQ5fCO6vLpO8aNMkeGMEgY16a57k6sPVUXcjIXA/edit?usp=sharing)
