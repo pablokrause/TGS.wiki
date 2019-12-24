@@ -12,4 +12,6 @@
 
 [Paths](https://github.com/pablokrause/TGS/wiki/Paths)
 
+[Equipment](https://github.com/pablokrause/TGS/wiki/Equipment)
+
 [Antagonists](https://github.com/pablokrause/TGS/wiki/Antagonists)
