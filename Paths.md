@@ -1,3 +1,4 @@
+* [Paths](https://docs.google.com/spreadsheets/d/14s5vEWWn31rz9esGytOwQ2ZsBsbj1rw85sa9Ehz-3y0/edit?usp=sharing)
 * [Dark Arts](https://docs.google.com/spreadsheets/d/1AgSIuZWk6-H8GHynNyTPUJMgVjXVq8amzgHTNWhZbXg/edit?usp=sharing)
 * [Prayers](https://docs.google.com/spreadsheets/d/1d3cQABo4pZNpa_09tEUvdnOnUUDImJwnWGmTUJiwl8c/edit?usp=sharing)
 * [Elementalist](https://docs.google.com/spreadsheets/d/1QD_0xJRGppsqXVx2CMdZuH4WKnTBQXTN1rvCLVzo4I8/edit?usp=sharing)
