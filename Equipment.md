@@ -19,3 +19,6 @@
 * Vehicles
 * Pets
 * Services
+
+### Encumbrance
+Each equipment has an encumbrance
