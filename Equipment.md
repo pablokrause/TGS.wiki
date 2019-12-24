@@ -1,3 +1,4 @@
+[Spreadsheet](https://docs.google.com/spreadsheets/d/1lmWj2_HWAEmYhx7YmT1FWw16WPzw_Ik0atvOnOIhsqk/edit?usp=sharing)
 ### Weapons
 
 * Light Accuracy: 2, Damage: 0
