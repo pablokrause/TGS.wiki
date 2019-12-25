@@ -34,12 +34,13 @@ Cartas: mantienen tus poderes y se pueden “Mejorar” como en Gloomhaven
 Adicional a la carta puedes moverte X (fijo?, speed) a menos que algo lo impida.
 * Declarar carta secundario o esperar? (Ataque a realizar, conjuro a castear, etc)
 ## Attack/Offense
-(Ranged, Melee,, Maneuver)
+(Ranged, Melee, Maneuver) Strong vs Focus, Weak vs Defense, Neutral vs Interact 
 ### I: Modified by your current weapon.
 * 	Melee: Coordination+Melee+Weapon
 * 	Ranged: Coordination+Ranged+Weapon
 * 	Maneuver: Check maneuver.
 ## Defense/Reposition
+Strong vs Offense, Neutral vs Focus, Weak vs Interact
 ### I: Fast
 * Dodge and Block: Add 1d10 to Defense per attack
 * Resist: Try to overcome grapple, physical status
@@ -54,6 +55,7 @@ Adicional a la carta puedes moverte X (fijo?, speed) a menos que algo lo impida.
 * 	Crawl: If prone: move X speed
 * 	Hide: Coordination+Stealth vs Mind+Perception (Requires to be disengaged, cover or concealment)
 ## Focus
+Strong vs Interact, Neutral vs Defense, Weak vs Offense
 (Pray, Cast, concentrate, save, Ready action, evaluate, Recover an action card)
 Damage or similar can disrupt focus.
 ### I: Slow
@@ -62,6 +64,7 @@ Damage or similar can disrupt focus.
 *  Ready: Declare an action and a trigger. This is considered expended regardless
 * Second Wind: Roll Body+Ego, recover Success stress/momentum/fatigue.
 ## Interact
+Strong vs Defense, Neutral vs Offense, Weak vs Focus
 Use: (Use object, don shield, open door, reload, etc)
 ### I: Slow
 	Use object
