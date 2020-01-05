@@ -17,21 +17,22 @@
 * Skills: Choose 3 and a Specialization
 * Experience: Enough for a new path, a lvl 2 ability
 # Attributes
-_Intentar que Coordination no sea el atributo overpowered._
+_Intentar que Flow no sea el atributo overpowered._
 ## Primary:
 (Base 2, 2 points to spent, max 5)
 
 * **Body**: (Strength, Power, Stamina)
-* **Coordination**: (Dexterity, Agility)
-* **Ego**: (Willpower, Charisma, self awareness)
-* **Mind**: (Intelligence, Wisdom)
+* **Flow**: (Dexterity, Agility, Coordination)
+* **Mind**: (Intelligence, Cunning, Perception)
+* **Soul**: (Willpower, Charisma, Self awareness)
+
 ## Secondary:
-* **Speed**: Coordination+Race- Armor penalty
-* **Initiative**: Coordination+Mind
-* **Defense**: 5+Coordination+Shield-Armor Penalty
+* **Speed**: Flow+Race- Armor penalty
+* **Initiative**: Flow+Mind
+* **Defense**: 5+Flow+Shield-Armor Penalty
 * **HP**: Body (do we need this?)
-* **Fatigue**: Body+Ego (Time fighting, time traveling/running, lack of food or drink, encumbrance)
-* **Willpower**: Ego
+* **Fatigue**: Body+Soul (Time fighting, time traveling/running, lack of food or drink, encumbrance)
+* **Willpower**: Soul
 
 # Skills
 *  **Proficient**: +3
