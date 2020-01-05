@@ -85,7 +85,7 @@ Positive/Negative
 * Personals (Trophies, Mementos)
 * Pet (Familiar, horse, companion)
 * Resources(Lifestyle)
-* Possessions (Ship, Arts, Jewerly) 
+* Possessions (Ship, Arts, Jewelry) 
 * Minions (Henchmen, Cannon fodder)
 * Homestead (Land, house, tower)
 ### Encumbrance (tied to supplies and equipment)
