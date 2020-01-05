@@ -22,6 +22,10 @@
 * * Elite: Two phases
 * * Bosses: Three phases
 
+# Tests
+Each test is a combination of 1 attribute plus one or more features plus a number of dice according to the circumstances.
+You can have a maximum number of successes (each die is checked individually) equal to your value on the attribute governing the check. 
+
 # [Combat](https://github.com/pablokrause/TGS/wiki/Combat)
 
 Based on Cards: Each player and enemy/enemy group choose a card face down:
