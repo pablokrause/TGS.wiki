@@ -93,7 +93,8 @@ Positive/Negative
   * Sustaining: Food, Water
   * Combat: Ammo, Potion
   * Exploration: Torches, Rope
-## Features
+## Traits
+[Traits](https://github.com/pablokrause/TGS/wiki/Traits) list
 Roll for 2 random initials.
 
 
