@@ -30,13 +30,13 @@ You can have a number of prepared cards, and they can be changed during a rest.
 Occult actions, choose cards blindly. Cards can be "Upgraded" selecting upgrade powers.
 You can always move X additionally to the chosen card.
 
-## Attack/Offense
+## Aggresion
 (Ranged, Melee, Maneuver) Strong vs Focus, Weak vs Defense, Neutral vs Interact 
 ### I: Modified by your current weapon.
 * 	Melee: Coordination+Melee+Weapon
 * 	Ranged: Coordination+Ranged+Weapon
 * 	Maneuver: Check maneuver.
-## Defense/Reposition
+## Caution
 Strong vs Offense, Neutral vs Focus, Weak vs Interact
 ### I: Fast
 * Dodge and Block: Add 1d10 to Defense per attack
@@ -111,13 +111,13 @@ Ver como funciona en combates N:1
 * Heridas pueden hacer daños a las partes (manos, ojos, etc)
 
 ### Maneuvers
-* Derribar
-* Desarmar
-* Arrebatar
-* Fintar
-* Arrollar
-* Cargar
-* Embestir
+* Shove/Push
+* Disarm
+* Take
+* Feint
+* Trample
+* Charge
+* Trip
 
 
 ### Defense:
@@ -153,7 +153,7 @@ Ver como funciona en combates N:1
 * Unharmed				
 * Hurt:	 
 * Wounded:  
-* Unconscious:	Chequeos de Stamina	Stamina	Chequeos de CON: Fallo: pierde 1, 10+ Se mantiene, 20+ Se levanta como destrozado. Pueden ser chequeos de medicina de otro	
+* Unconscious:	Chequeos de Stamina	Stamina	Chequeos de BODY: Fallo: pierde 1, 10+ Se mantiene, 20+ Se levanta como destrozado. Pueden ser chequeos de medicina de otro	
 * Dead	
 
 ### Willpower:
@@ -166,95 +166,12 @@ Ver como funciona en combates N:1
 If it would kill, it does permanent damage.
 
 
-Permanent Damage:
-
-Roll
-Body (1-3)
-Legs (4)
-Arms (5)
-Head (6)
-1
-Shake it off
-Shake it off
-Shake it off
-Shake it off
-2
-Knocked back
-Prone
-Hurt
-Hurt
-3
-Hurt
-Hurt
-Hurt
-Hurt
-4
-Hurt
-Hurt
-Hurt
-Scar: Stunned
-5
-Hurt
-Hurt
-Hurt
-Scar: Stunned
-6
-Hurt
-Hurt, Prone
-Contracture (Hurt, Slowed)
-Shattered Jaw (Hurt, stunned, cannot talk)
-7
-Hurt, Knocked back
-Knocked Down
-Amputated fingers (Hurt, Disadvantage,Permanent)
-Lose an eye  (Hurt, Bleed, Permanent)
-8
-Hurt, Broken Rib
-Hamstrung (Hurt,Prone+Bleed)
-Dislocated Shoulder (Hurt)
-Concussion:(Hurt, Unconscious)
-9
-Hurtm, Gaping chest wound (Bleed)
-Broken Leg (Hurt, Prone, Lasting, Slowed)
-Hurt, Broken Arm (Hurt, Lasting, No arm)
-Dead
-10
-Dead
-Hurt, Amputated Leg (Hurt, Bleeding, Prone, Slowed, Permanent)
-Dismembered Arm (Hurt, Permanent, No arm)
-Dead
-
-
 ## Trauma:
 * Phobia
 * Madness
 * Post Traumatic stress
 * Psicosis
 
-# Social
+# [Social](https://github.com/pablokrause/TGS/wiki/Social)
 
-Also Cards! (at least 4)
-* -Deceive
-* -Persuade
-* -Impose
-
-Use momentum too?
-
-
-* Lifestyle
-* Connections
-* Rewards
-
-Belief: provide bonus vs or pro some course of action
-
-Use cases:
-* Court: 2 parties trying to convince a third with arguments (Politics, Persuasion)
-* Haggle: Getting a discount or better deal (Persuasion or Politics)
-* Persuade: Convince a third party to take a particular decision (Persuasion)
-* Speech: Inspire a group of to a particular course of action (Presence)
-* Perform: Awe a group with a display (Expression)
-* Impersonate: Try to pass for someone else (Expression)
-* Bureaucracy: Getting a permit to do something (Politics)
-* Mingle/Carousing
-
-
+Social interaction is also based on cards.
