@@ -1,12 +1,11 @@
-# Combat
 
-Design Principles:
+# Design Principles:
 * Some simultaneity
 * 3-5 rounds in average?
 * There are debilitating attacks which give Stress, and defining strikes that use the opponents Stress.
 
-
-## Actions (4 cards)
+# Actions 
+(4 cards)
 
 You can have a number of prepared cards, and they can be changed during a rest.
 Occult actions, choose cards blindly. Cards can be "Upgraded" selecting upgrade powers.
@@ -57,7 +56,8 @@ Speak: Intimidate, coordinate, inspire, declamation,
 	Inspire: Soul+Expression, Dif X success= advantage, remove stress, and shaken.
 
 
-## Options (3 cards)
+# Options
+(3 cards)
 
 Each player will have 3 cards with 2 slots to prepare (6 slots in total).
 * Each option will modify or extend an action card.
