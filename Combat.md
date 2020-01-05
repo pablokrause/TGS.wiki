@@ -6,7 +6,7 @@ You can have a number of prepared cards, and they can be changed during a rest.
 Occult actions, choose cards blindly. Cards can be "Upgraded" selecting upgrade powers.
 You can always move X additionally to the chosen card.
 
-## Aggresion
+## Aggression
 (Ranged, Melee, Maneuver) Strong vs Focus, Weak vs Defense, Neutral vs Interact 
 ### I: Modified by your current weapon.
 * 	Melee: Coordination+Melee+Weapon
