@@ -24,15 +24,12 @@
 
 # Combat
 
-## Actions(4 cards)
+## Actions (4 cards)
 
-Puedes tener una cantidad de cartas “Preparadas” de acuerdo a tu nivel, las puedes cambiar en un descanso corto.
+You can have a number of prepared cards, and they can be changed during a rest.
+Occult actions, choose cards blindly. Cards can be "Upgraded" selecting upgrade powers.
+You can always move X additionally to the chosen card.
 
-Sistema de acciones ocultas, bajar cartas simultáneamente tipo Gloomhaven
-
-Cartas: mantienen tus poderes y se pueden “Mejorar” como en Gloomhaven
-Adicional a la carta puedes moverte X (fijo?, speed) a menos que algo lo impida.
-* Declarar carta secundario o esperar? (Ataque a realizar, conjuro a castear, etc)
 ## Attack/Offense
 (Ranged, Melee, Maneuver) Strong vs Focus, Weak vs Defense, Neutral vs Interact 
 ### I: Modified by your current weapon.
@@ -80,10 +77,10 @@ Speak: Intimidate, coordinate, inspire, declamate,
 
 ## Options (3 cards)
 
-Each player will have 3 cards with three slots to prepare (9 slots in total).
-* -Each option will modify or extend an action card.
-* -Some will require to expend that card (flip it over), annulling the other options as well.
-* -An expended card could be recovered with the focus action.
+Each player will have 3 cards with 2 slots to prepare (6 slots in total).
+* Each option will modify or extend an action card.
+* Some will require to expend that card (flip it over), annulling the other options as well.
+* An expended card could be recovered with the focus action.
 * Rolls
 
 
@@ -251,13 +248,13 @@ Use momentum too?
 Belief: provide bonus vs or pro some course of action
 
 Use cases:
-* -Court: 2 parties trying to convince a third with arguments (Politics, Persuasion)
-* -Haggle: Getting a discount or better deal (Persuasion or Politics)
-* -Persuade: Convince a third party to take a particular decision (Persuasion)
-* -Speech: Inspire a group of to a particular course of action (Presence)
-* -Perform: Awe a group with a display (Expression)
-* -Impersonate: Try to pass for someone else (Expression)
-* -Bureaucracy: Getting a permit to do something (Politics)
-* -Mingle/Carousing
-* -
+* Court: 2 parties trying to convince a third with arguments (Politics, Persuasion)
+* Haggle: Getting a discount or better deal (Persuasion or Politics)
+* Persuade: Convince a third party to take a particular decision (Persuasion)
+* Speech: Inspire a group of to a particular course of action (Presence)
+* Perform: Awe a group with a display (Expression)
+* Impersonate: Try to pass for someone else (Expression)
+* Bureaucracy: Getting a permit to do something (Politics)
+* Mingle/Carousing
+
 
