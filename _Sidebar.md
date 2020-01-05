@@ -1,10 +1,9 @@
 [Home](https://github.com/pablokrause/TGS/wiki)
 
 [Protagonists](https://github.com/pablokrause/TGS/wiki/Protagonists)
-
+- [Traits](https://github.com/pablokrause/TGS/wiki/Traits)
 
 [Drama](https://github.com/pablokrause/TGS/wiki/Drama)
-- [Traits](https://github.com/pablokrause/TGS/wiki/Traits)
 
 [Exploration](https://github.com/pablokrause/TGS/wiki/Exploration)
 
