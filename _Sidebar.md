@@ -4,6 +4,7 @@
 - [Traits](https://github.com/pablokrause/TGS/wiki/Traits)
 
 [Drama](https://github.com/pablokrause/TGS/wiki/Drama)
+- [Social](https://github.com/pablokrause/TGS/wiki/Social)
 
 [Exploration](https://github.com/pablokrause/TGS/wiki/Exploration)
 
