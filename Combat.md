@@ -1,5 +1,11 @@
 # Combat
 
+Design Principles:
+* Some simultaneity
+* 3-5 rounds in average?
+* There are debilitating attacks which give Stress, and defining strikes that use the opponents Stress.
+
+
 ## Actions (4 cards)
 
 You can have a number of prepared cards, and they can be changed during a rest.
@@ -34,20 +40,20 @@ Damage or similar can disrupt focus.
 ### I: Slow
 * Recover: Flip over an exhausted card
 * Evaluate: Mind+Knowledge Skill or Understanding 
-*  Ready: Declare an action and a trigger. This is considered expended regardless
-* Second Wind: Roll Body+Soul, recover Success stress/momentum/fatigue.
+* Ready: Declare an action and a trigger. This is considered expended regardless
+* Second Wind: Roll Body+Soul, recover Stress equal to the successes.
 ## Interact
 Strong vs Defense, Neutral vs Offense, Weak vs Focus
 Use: (Use object, don shield, open door, reload, etc)
-### I: Slow
-	Use object
-	Don shield
-Assist: Help, administer potion, distract.
 ### I: Medium
+Use Object:
+	Drink a Potion
+	Don shield
+Assist: 
+	Help, administer potion, distract.
 	Help: When a target hasn’t
 Speak: Intimidate, coordinate, inspire, declamation, 
-### I: Fast
-	Intimidate: Soul+Presence roll, vs Will power. Every success inflict a stress token. If it
+	Intimidate: Soul+Presence roll, vs Will power. Every success inflict a stress token.
 	Inspire: Soul+Expression, Dif X success= advantage, remove stress, and shaken.
 
 
@@ -58,33 +64,6 @@ Each player will have 3 cards with 2 slots to prepare (6 slots in total).
 * Some will require to expend that card (flip it over), annulling the other options as well.
 * An expended card could be recovered with the focus action.
 * Rolls
-
-
-### Momentum= Tokens (o dados!).
-
-Pruebas con 1d10, resultados con d6 (cantidad de éxitos)
-Especialidad tira 2 y te quedas con el mejor. Maestria agrega 1d6 (no se modifica)
-
-Ataques usan Skills (Existen ataques o poderes con otros skills).
-
-Ventaja te agrega otro dado y te quedas con el mejor (adicional a especialidad).
-
-1 Es fallo (Solo I te agrega uno en fatiga)
-10 Agrega 1d6 al resultado (por cada 10)
-Cada exito adicional agrega 1d6
-
-* Desventaja te quita. Imposible te resta 1d6 ademas
-
-* Intentar combate dinamico como en exalted (no puro HP), ganar ventaja (Momentum)
-
-Ver como funciona en combates N:1
-
-
-* Idea: exitos, tiras N d6, donde N=Body+Momentum-Armor, vs Dif=Body (ie, Body 4 = éxito es 5+), la cantidad de éxitos es igual a la cantidad de Momento 
-* Si la cantidad de éxitos es mayor a SOUL del objetivo en un solo ataque, el objetivo queda Shaken (no puede beneficiarse de ventaja).
-
-* Si haces heridas = Body, haces heridas del siguiente nivel.
-* Heridas pueden hacer daños a las partes (manos, ojos, etc)
 
 ### Maneuvers
 * Shove/Push
