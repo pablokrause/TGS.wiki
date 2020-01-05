@@ -19,7 +19,7 @@
 # Attributes
 _Intentar que Flow no sea el atributo overpowered._
 ## Primary:
-(Base 2, 2 points to spent, max 5)
+(Base 2, 2 points to spent, max 5), Value also limit the Degree of success of the test.
 
 * **Body**: (Strength, Power, Stamina)
 * **Flow**: (Dexterity, Agility, Coordination)
