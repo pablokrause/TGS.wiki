@@ -6,12 +6,12 @@
 * Personality
 * Choose a Background
 
-# Traits:
-* 2 Random features
+# Features:
+* 2 Random traits
 * Background will add: 
-* Extra Feature
-* Connections: Relationships (1 Primary, 2 Strong, at least 1 negative, at least 2 party members).
-* Patrimony
+* * Extra trait
+* * Connections: Relationships (1 Primary, 2 Strong, at least 1 negative, at least 2 party members).
+* * Patrimony
 * Paths: Choose 2, each will grant a skill.
 * Attributes: Base 2, 2 points to distribuite
 * Skills: Choose 3 and a Specialization
