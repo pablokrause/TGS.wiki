@@ -1,0 +1,149 @@
+# Combat
+
+## Actions (4 cards)
+
+You can have a number of prepared cards, and they can be changed during a rest.
+Occult actions, choose cards blindly. Cards can be "Upgraded" selecting upgrade powers.
+You can always move X additionally to the chosen card.
+
+## Aggresion
+(Ranged, Melee, Maneuver) Strong vs Focus, Weak vs Defense, Neutral vs Interact 
+### I: Modified by your current weapon.
+* 	Melee: Coordination+Melee+Weapon
+* 	Ranged: Coordination+Ranged+Weapon
+* 	Maneuver: Check maneuver.
+## Caution
+Strong vs Offense, Neutral vs Focus, Weak vs Interact
+### I: Fast
+* Dodge and Block: Add 1d10 to Defense per attack
+* Resist: Try to overcome grapple, physical status
+* 	Run: Body or Coordination + Athletics
+* 	Jump: Body or Coordination +Athletics
+* 	Climb: Body or Coordination +Athletics
+* 	Swim: Body or Coordination +Athletics
+* 	Tumble: Coordination+Agility
+* 	Disengage: Coordination+Agility
+* 	Balance: Coordination+Agility
+* Fly:
+* 	Crawl: If prone: move X speed
+* 	Hide: Coordination+Stealth vs Mind+Perception (Requires to be disengaged, cover or concealment)
+## Focus
+Strong vs Interact, Neutral vs Defense, Weak vs Offense
+(Pray, Cast, concentrate, save, Ready action, evaluate, Recover an action card)
+Damage or similar can disrupt focus.
+### I: Slow
+* Recover: Flip over an exhausted card
+* Evaluate: Mind+Knowledge Skill or Understanding 
+*  Ready: Declare an action and a trigger. This is considered expended regardless
+* Second Wind: Roll Body+Ego, recover Success stress/momentum/fatigue.
+## Interact
+Strong vs Defense, Neutral vs Offense, Weak vs Focus
+Use: (Use object, don shield, open door, reload, etc)
+### I: Slow
+	Use object
+	Don shield
+Assist: Help, administer potion, distract.
+### I: Medium
+	Help: When a target hasn’t
+Speak: Intimidate, coordinate, inspire, declamate, 
+### I: Fast
+	Intimidate: Ego+Presence roll, vs Will power. Every success inflict a stress token. If it
+	Inspire: Ego+Expression, Dif X success= advantage, remove stress, and shaken.
+
+
+## Options (3 cards)
+
+Each player will have 3 cards with 2 slots to prepare (6 slots in total).
+* Each option will modify or extend an action card.
+* Some will require to expend that card (flip it over), annulling the other options as well.
+* An expended card could be recovered with the focus action.
+* Rolls
+
+
+### Momentum= Tokens (o dados!).
+
+Pruebas con 1d10, resultados con d6 (cantidad de éxitos)
+Especialidad tira 2 y te quedas con el mejor. Maestria agrega 1d6 (no se modifica)
+
+Ataques usan Skills (Existen ataques o poderes con otros skills).
+
+Ventaja te agrega otro dado y te quedas con el mejor (adicional a especialidad).
+
+1 Es fallo (Solo I te agrega uno en fatiga)
+10 Agrega 1d6 al resultado (por cada 10)
+Cada exito adicional agrega 1d6
+
+* Desventaja te quita. Imposible te resta 1d6 ademas
+
+* Intentar combate dinamico como en exalted (no puro HP), ganar ventaja (Momentum)
+
+Ver como funciona en combates N:1
+
+
+* Idea: exitos, tiras N d6, donde N=Body+Momentum-Armor, vs Dif=Body (ie, Body 4 = éxito es 5+), la cantidad de éxitos es igual a la cantidad de Momento 
+* Si la cantidad de éxitos es mayor a EGO del objetivo en un solo ataque, el objetivo queda Shaken (no puede beneficiarse de ventaja).
+
+* Si haces heridas = Body, haces heridas del siguiente nivel.
+* Heridas pueden hacer daños a las partes (manos, ojos, etc)
+
+### Maneuvers
+* Shove/Push
+* Disarm
+* Take
+* Feint
+* Trample
+* Charge
+* Trip
+
+
+### Defense:
+* Block
+* Evade 
+
+* Positioning
+* Grid: Hexes 
+* Move: every turn (every turn? Based on speed or fixed?)
+* Vantage: Flanking/High ground
+* Riding: Mounted combat
+
+* Engaged: In Melee
+
+## Actions:
+
+* Run (Speed + Successes on athletics (so is not only speed).)
+* Disengage
+* Cover
+* Jump
+* Climb
+* Fly
+* Swim
+* Crawl: if you are prone
+* Stealth/Hide
+* Balance
+* Tumble
+
+
+## Health and Willpower
+
+### Health:				
+* Unharmed				
+* Hurt:	 
+* Wounded:  
+* Unconscious:	Chequeos de Stamina	Stamina	Chequeos de BODY: Fallo: pierde 1, 10+ Se mantiene, 20+ Se levanta como destrozado. Pueden ser chequeos de medicina de otro	
+* Dead	
+
+### Willpower:
+	
+* Normal	: base
+* Shaken:  -1 to rolls
+* Broken: Use lowest dice
+
+### Critical hits: 
+If it would kill, it does permanent damage.
+
+
+## Trauma:
+* Phobia
+* Madness
+* Post Traumatic stress
+* Psicosis
