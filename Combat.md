@@ -9,24 +9,24 @@ You can always move X additionally to the chosen card.
 ## Aggression
 (Ranged, Melee, Maneuver) Strong vs Focus, Weak vs Defense, Neutral vs Interact 
 ### I: Modified by your current weapon.
-* 	Melee: Coordination+Melee+Weapon
-* 	Ranged: Coordination+Ranged+Weapon
+* 	Melee: Flow+Melee+Weapon
+* 	Ranged: Flow+Ranged+Weapon
 * 	Maneuver: Check maneuver.
 ## Caution
 Strong vs Offense, Neutral vs Focus, Weak vs Interact
 ### I: Fast
 * Dodge and Block: Add 1d10 to Defense per attack
 * Resist: Try to overcome grapple, physical status
-* 	Run: Body or Coordination + Athletics
-* 	Jump: Body or Coordination +Athletics
-* 	Climb: Body or Coordination +Athletics
-* 	Swim: Body or Coordination +Athletics
-* 	Tumble: Coordination+Agility
-* 	Disengage: Coordination+Agility
-* 	Balance: Coordination+Agility
+* 	Run: Body or Flow + Athletics
+* 	Jump: Body or Flow+Athletics
+* 	Climb: Body or Flow+Athletics
+* 	Swim: Body or Flow+Athletics
+* 	Tumble: Flow+Agility
+* 	Disengage: Flow+Agility
+* 	Balance: Flow+Agility
 * Fly:
 * 	Crawl: If prone: move X speed
-* 	Hide: Coordination+Stealth vs Mind+Perception (Requires to be disengaged, cover or concealment)
+* 	Hide: Flow+Stealth vs Mind+Perception (Requires to be disengaged, cover or concealment)
 ## Focus
 Strong vs Interact, Neutral vs Defense, Weak vs Offense
 (Pray, Cast, concentrate, save, Ready action, evaluate, Recover an action card)
@@ -35,7 +35,7 @@ Damage or similar can disrupt focus.
 * Recover: Flip over an exhausted card
 * Evaluate: Mind+Knowledge Skill or Understanding 
 *  Ready: Declare an action and a trigger. This is considered expended regardless
-* Second Wind: Roll Body+Ego, recover Success stress/momentum/fatigue.
+* Second Wind: Roll Body+Soul, recover Success stress/momentum/fatigue.
 ## Interact
 Strong vs Defense, Neutral vs Offense, Weak vs Focus
 Use: (Use object, don shield, open door, reload, etc)
@@ -45,10 +45,10 @@ Use: (Use object, don shield, open door, reload, etc)
 Assist: Help, administer potion, distract.
 ### I: Medium
 	Help: When a target hasn’t
-Speak: Intimidate, coordinate, inspire, declamate, 
+Speak: Intimidate, coordinate, inspire, declamation, 
 ### I: Fast
-	Intimidate: Ego+Presence roll, vs Will power. Every success inflict a stress token. If it
-	Inspire: Ego+Expression, Dif X success= advantage, remove stress, and shaken.
+	Intimidate: Soul+Presence roll, vs Will power. Every success inflict a stress token. If it
+	Inspire: Soul+Expression, Dif X success= advantage, remove stress, and shaken.
 
 
 ## Options (3 cards)
@@ -81,7 +81,7 @@ Ver como funciona en combates N:1
 
 
 * Idea: exitos, tiras N d6, donde N=Body+Momentum-Armor, vs Dif=Body (ie, Body 4 = éxito es 5+), la cantidad de éxitos es igual a la cantidad de Momento 
-* Si la cantidad de éxitos es mayor a EGO del objetivo en un solo ataque, el objetivo queda Shaken (no puede beneficiarse de ventaja).
+* Si la cantidad de éxitos es mayor a SOUL del objetivo en un solo ataque, el objetivo queda Shaken (no puede beneficiarse de ventaja).
 
 * Si haces heridas = Body, haces heridas del siguiente nivel.
 * Heridas pueden hacer daños a las partes (manos, ojos, etc)
